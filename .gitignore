@@ -1,0 +1,32 @@
+# Build outputs
+build/
+Objects/
+Listings/
+Output/
+Debug/
+Release/
+
+# IDE files
+*.uvoptx
+*.uvguix.*
+*.ewp
+*.eww
+*.dep
+
+# Compiled objects
+*.o
+*.obj
+*.d
+*.elf
+*.hex
+*.bin
+*.map
+*.htm
+
+# Editor temp
+*.swp
+*.swo
+*~
+.vs/
+.vscode/
+*.bak
